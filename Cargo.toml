@@ -26,7 +26,7 @@ sys-locale = "0.3.2"
 global-hotkey = "0.9.0"
 # tao 0.37 enables its dbus feature by default (the XDG portal colour scheme for
 # windows). Oasis opens no window, so keep the 0.34 feature set and skip libdbus.
-tao = { version = "0.37.3", default-features = false, features = ["rwh_06", "x11"] }
+tao = { version = "0.38.0", default-features = false, features = ["rwh_06", "x11"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
 notify-rust = "4.19.0"
