@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.6](https://github.com/Project-Colony/Oasis/compare/v0.2.5...v0.2.6) (2026-12-18)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 27 updates ([#46](https://github.com/Project-Colony/Oasis/issues/46)) ([bdf228f](https://github.com/Project-Colony/Oasis/commit/bdf228f5bb762bdfb419e93b7cf2341aa37908ec))
+
 ## [0.2.5](https://github.com/Project-Colony/Oasis/compare/v0.2.4...v0.2.5) (2026-12-12)
 
 
