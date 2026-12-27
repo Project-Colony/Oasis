@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.7](https://github.com/Project-Colony/Oasis/compare/v0.2.6...v0.2.7) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 27 updates ([#51](https://github.com/Project-Colony/Oasis/issues/51)) ([a08060a](https://github.com/Project-Colony/Oasis/commit/a08060af2809eddbfb29d578906f403ee8c98e92))
+* **deps:** bump zbus_macros from 6.6.0 to 6.7.0 ([#52](https://github.com/Project-Colony/Oasis/issues/52)) ([3422add](https://github.com/Project-Colony/Oasis/commit/3422addbf1335f1092ebaf12d0a6b7527738eb11))
+* **deps:** update tao to 0.38.0 and windows-sys to 0.101.0 ([#48](https://github.com/Project-Colony/Oasis/issues/48)) ([f9a3349](https://github.com/Project-Colony/Oasis/commit/f9a33497ccc71b1d4989ae40550fa5d26e5edec1))
+
 ## [0.2.6](https://github.com/Project-Colony/Oasis/compare/v0.2.5...v0.2.6) (2026-12-18)
 
 
