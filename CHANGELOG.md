@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.8](https://github.com/Project-Colony/Oasis/compare/v0.2.7...v0.2.8) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** bump windows-registry from 0.6.1 to 0.101.0 ([#53](https://github.com/Project-Colony/Oasis/issues/53)) ([cf8c70a](https://github.com/Project-Colony/Oasis/commit/cf8c70a67df12f256d5715d9fc18b5d168e5cef6))
+* **deps:** update the dependencies ([#55](https://github.com/Project-Colony/Oasis/issues/55)) ([bcbe66c](https://github.com/Project-Colony/Oasis/commit/bcbe66c8e8f67d4ef66051445c84fa4ac7bd27cb))
+
 ## [0.2.7](https://github.com/Project-Colony/Oasis/compare/v0.2.6...v0.2.7) (2026-12-25)
 
 
