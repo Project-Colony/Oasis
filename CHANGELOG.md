@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.9](https://github.com/Project-Colony/Oasis/compare/v0.2.8...v0.2.9) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#58](https://github.com/Project-Colony/Oasis/issues/58)) ([27f1a75](https://github.com/Project-Colony/Oasis/commit/27f1a75496685b8fb638f36d25acb442cd579aed))
+* **deps:** bump the cargo-minor group with 35 updates ([#57](https://github.com/Project-Colony/Oasis/issues/57)) ([5404b09](https://github.com/Project-Colony/Oasis/commit/5404b09c1b8ca037de4e2ae76fbd1b3d227fc8ec))
+
 ## [0.2.8](https://github.com/Project-Colony/Oasis/compare/v0.2.7...v0.2.8) (2026-12-31)
 
 
